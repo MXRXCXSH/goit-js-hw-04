@@ -1,7 +1,7 @@
 function isEnoughCapacity(products, containerSize) {
   let totalQuantityOfProducts = 0;
   let arrayOfProductsQuantity = Object.values(products);
-  for (calculate of arrayOfProductsQuantity) {
+  for (let calculate of arrayOfProductsQuantity) {
     totalQuantityOfProducts += calculate;
   }
   if (totalQuantityOfProducts <= containerSize) {
